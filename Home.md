@@ -1,5 +1,6 @@
 ESERCIZIO CREAZIONE THREAD
 
+
 Bisognava realizzare 2 classi che estendevano la classe Thread.
 Nella prima Classe "Hi" bisognava scrivere 10 volte "Hi" sullo schermo.
 Nella seconda Classe "Hello" bisognava scrivere 10 volte "Hello sullo schermo.
