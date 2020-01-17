@@ -1,5 +1,7 @@
 Creazione di due Thread
+
 Consegna esercizio
+
 Creazione di due Thread: L'obiettivo è realizzare due classi che estendono la classe Thread, la classe Hi e la classe Hello. Il metodo "run" di entrambe le classi stampano 10 volte, rispettivamente, "Hi" ed "Hello", ma quando vengono eseguiti i due thread nel main si può notare che le due parole vengono stampate casualmente e non in ordine; e non è detto che un thread termini la sua esecuzione prima dell'inizio dell'altro thread.
 
 Spiegazione risultati
