@@ -1,6 +1,6 @@
 CREAZIONE DI DUE THREAD
 
-CONSEGNA
+CONSEGNA ESERCIZIO
 
 Creazione di due Thread: L'obiettivo è realizzare due classi che estendono la classe Thread, la classe Hi e la classe Hello. Il metodo "run" di entrambe le classi stampano 10 volte, rispettivamente, "Hi" ed "Hello", ma quando vengono eseguiti i due thread nel main si può notare che le due parole vengono stampate casualmente e non in ordine; e non è detto che un thread termini la sua esecuzione prima dell'inizio dell'altro thread.
 
@@ -14,12 +14,11 @@ CONFLITTO TRA THREAD
 
 CONSEGNA ESERCIZIO
 
-1) Realizzare 1 classe che estende la classe Thread - classe Inc1000 al cui interno possiede una variabile STATIC (count) e che esegua un ciclo for che incrementi la variabile (count = count +1) 1000 volte. (Nota Bene: inserire tra un incremento e il successivo un intervallo di 1ms usando la seguente instruzione: Thread.sleep(1);) - classe TestInc1000 che avvia 2 thread usando la classe Inc1000 e quindi stampi il risultato su schermo. Nota Bene: Per accedere alla variabile count posso usare la seguente sintassi: inc1000.count... per quale motivo? Questo esercizio vuole mostrare che anche main viene eseguito in un thread e può terminare prima degli altri threads che avvia.
+1) Realizzare 1 classe che estende la classe Thread - classe Inc1000 al cui interno possiede una variabile STATIC (count) e che esegua un ciclo for che incrementi la variabile (count = count +1) 1000 volte. - classe TestInc1000 che avvia 2 thread usando la classe Inc1000 e quindi stampi il risultato su schermo. Questo esercizio vuole mostrare che anche main viene eseguito in un thread e può terminare prima degli altri threads che avvia.   
 
 2) Modificare il main dell'esercizio 1 per aspettare che i 2 threads avviati terminino prima di stampare su schermo il risultato. Questo esercizio vuole mostrare il verificarsi dei conflitti durante l'accesso alla variabile condivisa.
 
 3) Modificare il codice per eliminare il conflitto tra i 2 threads
-
 usare la parola chiave syncronized con il metodo inc1() che esegue l'incremento di 1.
 
 SPIEGAZIONE RISULTATO
